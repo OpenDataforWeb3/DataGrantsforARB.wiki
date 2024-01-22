@@ -17,7 +17,7 @@ In Step 2, after the council reviewing issues and attaching bounties to them hav
 
 In Step 3, you will get paid.  First, though, behind the scenes the council will be judging all submissions.  We will publicize working docs on this wiki - including working criteria for the selection and review of the bounties - and we will update the ThankARB community on the ARB forum and in other places that are recommended to us by the ThankARB community.  
 
-Time Lines:
+### Time Lines:
 - Issues Gathered:  through January 29th
 - Council converts issues to bounties:  February 1st
 - Submissions for bounties:  February 22nd
