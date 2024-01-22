@@ -2,6 +2,8 @@ The Data Grants for ARB program was conceptualized in late 2023 and is being lau
 
 The goal is to be permissionless on the front end - and opinionated on the next two steps, crowdsourcing expertise both in the creation of the submissions and the responses AND in the establishment of bounties and awarding of bounties.  So we crowdsource both contributions and evaluations.
 
+![](https://github.com/OpenDataforWeb3/DataGrantsforARB/blob/main/PSB%20ODC.PNG)
+
 ### Step 1: 
 The first step is to solicit ideas having to do with Grants analysis and Sybil or influence analysis.  You might have ideas of how to combine the two, for example looking at the networks of influences of those approving grants in ARB and ThankARB.  If so, just enter the idea as an issue in this repository.  You will see there an example issue.
 
