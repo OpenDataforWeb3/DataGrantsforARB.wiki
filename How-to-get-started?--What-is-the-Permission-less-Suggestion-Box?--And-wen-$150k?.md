@@ -20,9 +20,9 @@ In Step 2, after the council reviewing issues and attaching bounties to them hav
 In Step 3, you will get paid.  First, though, behind the scenes the council will be judging all submissions.  We will publicize working docs on this wiki - including working criteria for the selection and review of the bounties - and we will update the ThankARB community on the ARB forum and in other places that are recommended to us by the ThankARB community.  
 
 ### Time Lines:
-- Issues Gathered:  through February 16th
-- Council converts first issues to bounties:  February 1st and then ongoing thereafter
-- Submissions for bounties:  ongoing up to February 22nd
-- Bounties judged & submitted to ARB multi-sig for payment:  February 26th
+- Issues Gathered:  through the end of February.
+- Council converts first issues to bounties:  As soon as February 1st and then ongoing thereafter
+- Submissions for bounties:  ongoing up to March 15th
+- Bounties judged & submitted to ARB multi-sig for payment:  Two tranches - one the end of February and the second in mid March.  
 
-In short - to get started you should think about the area of focus on this program, looking at Grant program efficacy and networks of collusion such as Sybils - and open an issue and perhaps assemble a team or at least a set up to solve it.  
+In short - to get started you should think about the area of focus on this program, looking at Grant program efficacy and networks of influence such as Sybils - and open an issue and perhaps assemble a team or at least a setup to solve it.  
