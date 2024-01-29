@@ -9,9 +9,9 @@ I may do so myself as well - after all it is permissionless - however it would b
 - do try to be as specific as possible about what you'd like to see
 - try to capture the spirit of what you are after - the purpose - as well as some approaches to achieve it
 
-Grant Analysis:
+**Grant Analysis:**
 
-Tool support:
+_Tool support:_
 - Build an initial version of something similar to the Gitcoin Grants Portal - however with ARB Grants data.  Ideally, this could be done via a PR to the Gitcoin Grants Portal itself.  Storing the data on IPFS and making it accessible via Parquet both would seem to be wins. This will require some digging around to find good data sources and so on.  https://davidgasquez.github.io/gitcoin-grants-data-portal/  
 
 **Analysis:**
